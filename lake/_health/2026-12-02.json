@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02",
+  "rows": 2099,
+  "previous_rows": 2099,
+  "priced_share": 1.0,
+  "source_age_hours": 10.8,
+  "checks": {
+    "row_count": true,
+    "no_big_drop": true,
+    "keys_not_null": true,
+    "mostly_priced": true,
+    "fresh": true
+  },
+  "passed": true,
+  "checked_at": "2026-12-02T03:22:26+00:00"
+}
