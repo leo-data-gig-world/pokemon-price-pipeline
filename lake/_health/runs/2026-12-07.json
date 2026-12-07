@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-07",
+  "started_at": "2026-12-07T20:05:26+00:00",
+  "stages": {
+    "extract": {
+      "rows": 2099,
+      "ok": true,
+      "seconds": 9.1,
+      "recorded_at": "2026-12-07T20:05:35+00:00"
+    },
+    "checks": {
+      "ok": true,
+      "seconds": 0.0,
+      "recorded_at": "2026-12-07T20:05:35+00:00"
+    },
+    "dbt": {
+      "tests_pass": 11,
+      "tests_fail": 0,
+      "tests_warn": 0,
+      "models_ok": 3,
+      "models_error": 0,
+      "ok": true,
+      "seconds": 5.1,
+      "recorded_at": "2026-12-07T20:05:40+00:00"
+    },
+    "spikes": {
+      "spikes": 19,
+      "ok": true,
+      "seconds": 0.0,
+      "recorded_at": "2026-12-07T20:05:40+00:00"
+    },
+    "summary": {
+      "ok": true,
+      "seconds": 0.0,
+      "recorded_at": "2026-12-07T20:05:40+00:00"
+    }
+  },
+  "trigger": "schedule",
+  "run_url": "https://github.com/leo-data-gig-world/pokemon-price-pipeline/actions/runs/47907085828",
+  "status": "passed",
+  "failed_stage": null,
+  "finished_at": "2026-12-07T20:05:41+00:00"
+}

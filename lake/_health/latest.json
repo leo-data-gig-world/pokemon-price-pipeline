@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "rows": 2099,
   "previous_rows": 2099,
   "priced_share": 1.0,
-  "source_age_hours": 0.2,
+  "source_age_hours": 4.4,
   "checks": {
     "row_count": true,
     "no_big_drop": true,
@@ -12,5 +12,5 @@
     "fresh": true
   },
   "passed": true,
-  "checked_at": "2026-12-06T15:54:46+00:00"
+  "checked_at": "2026-12-07T20:05:35+00:00"
 }
