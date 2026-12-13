@@ -1,121 +1,121 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "cards_priced": 1049,
   "top_cards": [
     {
       "card": "Umbreon ex",
       "set": "sv08.5",
       "variant": "holofoil",
-      "price_usd": 1026.32
+      "price_usd": 1017.85
     },
     {
       "card": "Sylveon ex",
       "set": "sv08.5",
       "variant": "holofoil",
-      "price_usd": 337.6
+      "price_usd": 337.44
     },
     {
       "card": "Team Rocket's Mewtwo ex",
       "set": "sv10",
       "variant": "holofoil",
-      "price_usd": 313.32
+      "price_usd": 311.0
     },
     {
       "card": "Charizard ex",
       "set": "sv03.5",
       "variant": "holofoil",
-      "price_usd": 299.07
+      "price_usd": 298.87
     },
     {
       "card": "Leafeon ex",
       "set": "sv08.5",
       "variant": "holofoil",
-      "price_usd": 231.95
+      "price_usd": 230.85
     },
     {
       "card": "Glaceon ex",
       "set": "sv08.5",
       "variant": "holofoil",
-      "price_usd": 199.81
+      "price_usd": 197.56
     },
     {
       "card": "Espeon ex",
       "set": "sv08.5",
       "variant": "holofoil",
-      "price_usd": 193.26
+      "price_usd": 192.62
     },
     {
       "card": "Vaporeon ex",
       "set": "sv08.5",
       "variant": "holofoil",
-      "price_usd": 184.36
+      "price_usd": 184.13
     }
   ],
   "movers": [
     {
-      "card": "Daisy's Help",
-      "set": "sv03.5",
-      "variant": "holofoil",
-      "price_usd": 2.25,
-      "prev_usd": 2.69,
-      "change_pct": -16.4
-    },
-    {
-      "card": "Team Rocket's Ariana",
+      "card": "Team Rocket's Raticate",
       "set": "sv10",
       "variant": "holofoil",
-      "price_usd": 2.93,
-      "prev_usd": 3.49,
-      "change_pct": -16.0
+      "price_usd": 2.64,
+      "prev_usd": 4.07,
+      "change_pct": -35.1
     },
     {
-      "card": "Ninetales ex",
+      "card": "Mew ex",
       "set": "sv03.5",
       "variant": "holofoil",
-      "price_usd": 1.84,
-      "prev_usd": 2.14,
-      "change_pct": -14.0
+      "price_usd": 5.57,
+      "prev_usd": 6.81,
+      "change_pct": -18.2
     },
     {
-      "card": "Zamazenta",
-      "set": "sv10",
-      "variant": "holofoil",
-      "price_usd": 3.75,
-      "prev_usd": 3.33,
-      "change_pct": 12.6
-    },
-    {
-      "card": "Basic Psychic Energy",
-      "set": "sv03.5",
-      "variant": "holofoil",
-      "price_usd": 3.92,
-      "prev_usd": 4.37,
-      "change_pct": -10.3
-    },
-    {
-      "card": "Leafeon ex",
+      "card": "Flareon ex",
       "set": "sv08.5",
       "variant": "holofoil",
-      "price_usd": 3.44,
-      "prev_usd": 3.81,
-      "change_pct": -9.7
+      "price_usd": 4.9,
+      "prev_usd": 5.96,
+      "change_pct": -17.8
     },
     {
       "card": "Walking Wake ex",
       "set": "sv08.5",
       "variant": "holofoil",
-      "price_usd": 9.17,
-      "prev_usd": 8.56,
-      "change_pct": 7.1
+      "price_usd": 7.57,
+      "prev_usd": 9.17,
+      "change_pct": -17.4
     },
     {
-      "card": "Teal Mask Ogerpon ex",
+      "card": "Team Rocket's Nidoking ex",
+      "set": "sv10",
+      "variant": "holofoil",
+      "price_usd": 2.91,
+      "prev_usd": 3.52,
+      "change_pct": -17.3
+    },
+    {
+      "card": "Ninetales ex",
+      "set": "sv03.5",
+      "variant": "holofoil",
+      "price_usd": 2.08,
+      "prev_usd": 1.84,
+      "change_pct": 13.0
+    },
+    {
+      "card": "Team Rocket's Ariana",
+      "set": "sv10",
+      "variant": "holofoil",
+      "price_usd": 2.55,
+      "prev_usd": 2.93,
+      "change_pct": -13.0
+    },
+    {
+      "card": "Sylveon ex",
       "set": "sv08.5",
       "variant": "holofoil",
-      "price_usd": 2.04,
-      "prev_usd": 2.18,
-      "change_pct": -6.4
+      "price_usd": 3.07,
+      "prev_usd": 2.74,
+      "change_pct": 12.0
     }
   ],
-  "compared_to": "2026-12-11"
+  "compared_to": "2026-12-12"
 }
