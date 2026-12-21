@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:46:51+00:00",
+  "generated_at": "2026-12-21T15:58:58+00:00",
   "days": [
     {
       "date": "2026-11-14",
@@ -822,6 +822,29 @@
         "spikes": 0.0
       },
       "spikes": 8
+    },
+    {
+      "date": "2026-12-21",
+      "status": "passed",
+      "failed_stage": null,
+      "trigger": "schedule",
+      "run_url": "https://github.com/leo-data-gig-world/pokemon-price-pipeline/actions/runs/50840098914",
+      "rows": 2099,
+      "priced_share": 1.0,
+      "source_age_hours": 0.7,
+      "checks_passed": 5,
+      "checks_total": 5,
+      "tests_pass": 11,
+      "tests_fail": 0,
+      "models_ok": 3,
+      "seconds": {
+        "extract": 11.6,
+        "checks": 0.0,
+        "dbt": 5.7,
+        "summary": 0.0,
+        "spikes": 0.0
+      },
+      "spikes": 10
     }
   ],
   "watchlist": {
@@ -974,6 +997,10 @@
           {
             "date": "2026-12-20",
             "usd": 1011.54
+          },
+          {
+            "date": "2026-12-21",
+            "usd": 1011.54
           }
         ]
       },
@@ -1125,6 +1152,10 @@
           {
             "date": "2026-12-20",
             "usd": 343.15
+          },
+          {
+            "date": "2026-12-21",
+            "usd": 343.48
           }
         ]
       },
@@ -1276,6 +1307,10 @@
           {
             "date": "2026-12-20",
             "usd": 313.66
+          },
+          {
+            "date": "2026-12-21",
+            "usd": 316.72
           }
         ]
       },
@@ -1427,6 +1462,10 @@
           {
             "date": "2026-12-20",
             "usd": 298.98
+          },
+          {
+            "date": "2026-12-21",
+            "usd": 299.39
           }
         ]
       },
@@ -1578,6 +1617,10 @@
           {
             "date": "2026-12-20",
             "usd": 226.19
+          },
+          {
+            "date": "2026-12-21",
+            "usd": 225.72
           }
         ]
       }
