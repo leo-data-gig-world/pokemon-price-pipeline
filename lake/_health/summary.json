@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "cards_priced": 1049,
   "top_cards": [
     {
@@ -53,69 +53,69 @@
   ],
   "movers": [
     {
+      "card": "Charizard ex",
+      "set": "sv03.5",
+      "variant": "holofoil",
+      "price_usd": 9.15,
+      "prev_usd": 9.15,
+      "change_pct": 0.0
+    },
+    {
+      "card": "Blastoise ex",
+      "set": "sv03.5",
+      "variant": "holofoil",
+      "price_usd": 2.08,
+      "prev_usd": 2.08,
+      "change_pct": 0.0
+    },
+    {
+      "card": "Kakuna",
+      "set": "sv03.5",
+      "variant": "reverse-holofoil",
+      "price_usd": 2.05,
+      "prev_usd": 2.05,
+      "change_pct": 0.0
+    },
+    {
       "card": "Ninetales ex",
       "set": "sv03.5",
       "variant": "holofoil",
       "price_usd": 2.82,
-      "prev_usd": 2.13,
-      "change_pct": 32.4
+      "prev_usd": 2.82,
+      "change_pct": 0.0
     },
     {
-      "card": "Teal Mask Ogerpon ex",
-      "set": "sv08.5",
-      "variant": "holofoil",
-      "price_usd": 2.88,
-      "prev_usd": 2.4,
-      "change_pct": 20.0
-    },
-    {
-      "card": "Dragonite",
-      "set": "sv03.5",
-      "variant": "reverse-holofoil",
-      "price_usd": 3.85,
-      "prev_usd": 3.28,
-      "change_pct": 17.4
-    },
-    {
-      "card": "Switch",
+      "card": "Gengar",
       "set": "sv03.5",
       "variant": "holofoil",
-      "price_usd": 3.19,
-      "prev_usd": 2.73,
-      "change_pct": 16.8
-    },
-    {
-      "card": "Glaceon ex",
-      "set": "sv08.5",
-      "variant": "holofoil",
-      "price_usd": 2.06,
-      "prev_usd": 1.77,
-      "change_pct": 16.4
-    },
-    {
-      "card": "Clamperl",
-      "set": "sv10",
-      "variant": "holofoil",
-      "price_usd": 3.17,
-      "prev_usd": 3.6,
-      "change_pct": -11.9
-    },
-    {
-      "card": "Alakazam ex",
-      "set": "sv03.5",
-      "variant": "holofoil",
-      "price_usd": 8.94,
-      "prev_usd": 8.2,
-      "change_pct": 9.0
+      "price_usd": 2.82,
+      "prev_usd": 2.82,
+      "change_pct": 0.0
     },
     {
       "card": "Gengar",
       "set": "sv03.5",
       "variant": "reverse-holofoil",
       "price_usd": 8.65,
-      "prev_usd": 9.46,
-      "change_pct": -8.6
+      "prev_usd": 8.65,
+      "change_pct": 0.0
+    },
+    {
+      "card": "Snorlax",
+      "set": "sv03.5",
+      "variant": "reverse-holofoil",
+      "price_usd": 4.48,
+      "prev_usd": 4.48,
+      "change_pct": 0.0
+    },
+    {
+      "card": "Dragonite",
+      "set": "sv03.5",
+      "variant": "reverse-holofoil",
+      "price_usd": 3.85,
+      "prev_usd": 3.85,
+      "change_pct": 0.0
     }
   ],
-  "compared_to": "2026-12-20"
+  "compared_to": "2026-12-21"
 }
