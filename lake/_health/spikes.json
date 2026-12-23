@@ -1,4 +1,122 @@
 {
-  "date": "2026-12-22",
-  "spikes": []
+  "date": "2026-12-23",
+  "spikes": [
+    {
+      "price_date": "2026-12-23",
+      "card_id": "sv08.5-023",
+      "card_name": "Vaporeon ex",
+      "set_id": "sv08.5",
+      "source": "tcgplayer",
+      "variant": "holofoil",
+      "currency": "USD",
+      "market": 2.95,
+      "avg_prev_7d": 3.41,
+      "zscore_7d": -10.84,
+      "day_change_pct": -13.7
+    },
+    {
+      "price_date": "2026-12-23",
+      "card_id": "sv10-238",
+      "card_name": "Team Rocket's Giovanni",
+      "set_id": "sv10",
+      "source": "tcgplayer",
+      "variant": "holofoil",
+      "currency": "USD",
+      "market": 17.41,
+      "avg_prev_7d": 17.87,
+      "zscore_7d": -4.97,
+      "day_change_pct": -2.1
+    },
+    {
+      "price_date": "2026-12-23",
+      "card_id": "sv10-234",
+      "card_name": "Team Rocket's Crobat ex",
+      "set_id": "sv10",
+      "source": "tcgplayer",
+      "variant": "holofoil",
+      "currency": "USD",
+      "market": 38.55,
+      "avg_prev_7d": 37.9,
+      "zscore_7d": 4.1,
+      "day_change_pct": 1.2
+    },
+    {
+      "price_date": "2026-12-23",
+      "card_id": "sv08.5-060",
+      "card_name": "Umbreon ex",
+      "set_id": "sv08.5",
+      "source": "tcgplayer",
+      "variant": "holofoil",
+      "currency": "USD",
+      "market": 5.71,
+      "avg_prev_7d": 6.38,
+      "zscore_7d": -3.88,
+      "day_change_pct": -7.9
+    },
+    {
+      "price_date": "2026-12-23",
+      "card_id": "sv10-230",
+      "card_name": "Ethan's Ho-Oh ex",
+      "set_id": "sv10",
+      "source": "tcgplayer",
+      "variant": "holofoil",
+      "currency": "USD",
+      "market": 107.55,
+      "avg_prev_7d": 108.71,
+      "zscore_7d": -3.57,
+      "day_change_pct": -0.8
+    },
+    {
+      "price_date": "2026-12-23",
+      "card_id": "sv03.5-180",
+      "card_name": "Omanyte",
+      "set_id": "sv03.5",
+      "source": "tcgplayer",
+      "variant": "holofoil",
+      "currency": "USD",
+      "market": 11.51,
+      "avg_prev_7d": 11.95,
+      "zscore_7d": -3.44,
+      "day_change_pct": -3.7
+    },
+    {
+      "price_date": "2026-12-23",
+      "card_id": "sv08.5-034",
+      "card_name": "Espeon ex",
+      "set_id": "sv08.5",
+      "source": "tcgplayer",
+      "variant": "holofoil",
+      "currency": "USD",
+      "market": 2.49,
+      "avg_prev_7d": 2.86,
+      "zscore_7d": -3.13,
+      "day_change_pct": -12.0
+    },
+    {
+      "price_date": "2026-12-23",
+      "card_id": "sv03.5-170",
+      "card_name": "Squirtle",
+      "set_id": "sv03.5",
+      "source": "tcgplayer",
+      "variant": "holofoil",
+      "currency": "USD",
+      "market": 78.05,
+      "avg_prev_7d": 76.8,
+      "zscore_7d": 3.1,
+      "day_change_pct": 1.0
+    },
+    {
+      "price_date": "2026-12-23",
+      "card_id": "sv08.5-157",
+      "card_name": "Iron Valiant ex",
+      "set_id": "sv08.5",
+      "source": "tcgplayer",
+      "variant": "holofoil",
+      "currency": "USD",
+      "market": 41.73,
+      "avg_prev_7d": 41.99,
+      "zscore_7d": -3.05,
+      "day_change_pct": -0.4
+    }
+  ]
 }
